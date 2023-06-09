@@ -1,0 +1,1 @@
+today we started learning about was pricing and how we can manage the pricing 

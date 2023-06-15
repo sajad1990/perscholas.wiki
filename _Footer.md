@@ -1,0 +1,1 @@
+today we learned about EC2 and different type of it and every other things such as privet key and public key SSH and so on 
